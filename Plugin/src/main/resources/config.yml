@@ -1,0 +1,8 @@
+bind: 0.0.0.0
+port: 8080
+path: /resourcepack.zip
+requirePack: true
+prompt: "A custom resource pack is required to join this server."
+geyserPacksDir: ../Geyser/packs
+javaPackFormat: 34
+bedrockMinEngineVersion: [1, 21, 0]

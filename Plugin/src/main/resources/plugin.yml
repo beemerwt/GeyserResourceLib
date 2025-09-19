@@ -1,0 +1,5 @@
+name: GeyserResourceLib
+main: com.github.beemerwt.geyser.resourcelib.ResourceLibPlugin
+version: 1.0.0
+api-version: 1.20
+load: STARTUP
